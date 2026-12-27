@@ -25,6 +25,7 @@ I build custom software for clients through ShipCode, with a focus on web applic
 - 🥇 **First Place · UTE SV-Startup 2026** - Track 1, Industry, Manufacturing and Technology.
 - 🥈 **Second Place · AWS Hackathon Take Ownership Build Challenge**
 - 🥉 **Third Place · Hackathon HCM-UTE 2026**
+- 🥉 **Third Place · IT Hackathon 2026** - International University, VNU-HCM (HCMIU), with [SeamNest](https://github.com/nguyenkhang310/FinalHackathonIU), a fabric nesting and cutting planner.
 - **Top 10 · UIT Data Science Challenge 2026** - HCMUTE-ShipCODE team, with a Vietnamese legal information retrieval and question-answering system. [Team repository and results](https://github.com/solvarhuynh/UIT-Data-Science-Challenge-2026#ghi-nhận)
 
 ## Featured Work
